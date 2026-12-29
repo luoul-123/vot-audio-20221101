@@ -1,0 +1,1041 @@
+{
+  "groups": {
+    "act21side": {
+      "base": "https://luoul-123.github.io/vot-audio-20221101/",
+      "images": {
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/images/33_i01.png": [
+          "media/a01f27113dd887eeefe82d39dc5a0528edb174450243f0bd42687e2d08235793.png",
+          "5d70121f74869ad5872a0c9e4a0fbd3b19752caeeb02c079c7798b2c49c84e23"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/images/33_i14.png": [
+          "media/63e9ee399360ed3bc29adc169d470e4ca26d7a97ed515d8143d886f6123b201a.png",
+          "f757e7b7f7e35c8847ba57b76e05d38a11699a61f30dc563fc764ab857a4bca1"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/images/33_i02.png": [
+          "media/51fd8bfdd4a1a8219d7f55580e46fe7f796107771a74b8d2f2bb03eaf9c75541.png",
+          "774e77402196e84ac0ea6b0d31397c2bef66a0af8f575f3f3d0d0789e1a73386"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/images/33_i03.png": [
+          "media/d39350a74399628f882473537abd80ebe00d9c99ba9625e4019d52422e5f594e.png",
+          "97b6e5c1eee23cd6c82d0fbbfd0ef6d97be04a2b172f8b7b0b2981171a6457e5"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/images/33_i15.png": [
+          "media/af42458ff0954b61debc714ecc17afc69da0cf0684318d7a0d49ba3e7c71a1ca.png",
+          "08e455dc775bfc00064f51b2cfe2e62e2171b0b2fd1577851132e5c7f32b77f7"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/images/33_i04.png": [
+          "media/69d6f78979cb6f18b3ef8884344d8db5f802bb6a15b3f0b5073a79bc45fca66e.png",
+          "0c1304580aa665799c83b79bc09416c8ceb94b39af29afc76087f57485652f1c"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/images/33_i18.png": [
+          "media/cbfa03b0e04f6a876021b80e5517b3f4d61ec36ca62f3ca3c4402cd7548d4bc9.png",
+          "de97cd43305b3538383eba4a2e41853ba76ca3ef14209bc9c6e241826059b7bb"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/images/33_i09.png": [
+          "media/6e9faba5a8819a410ea3b56e4cee9c1d6233f5533d738b2bc971ea1e7a74110b.png",
+          "a373d82eee32dcecd9611f8e2dea6a26888945bb0ae83edc19050a5251887776"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/images/33_i06.png": [
+          "media/22fb3cfc7391a1a4bff5c832cbdaad59d55f298f2b6e189c6337147d247da7a7.png",
+          "bf8c437ae29c8fe72deb87f9c46651b729c598c53fb0665d38ab902efa6af17a"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/images/33_i08.png": [
+          "media/270e1e3a2bcfb8f078ef36aca5e8b7dc87945d27bb52724b711dc3c19adacca7.png",
+          "6983df77a964aff8118edfd4354becf215c9b94ce23d74acca961b213d6e3057"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/images/33_i12.png": [
+          "media/4eec2d2514730030b29c1c20632e7b46144f8f2168a8b18093c0da70902f627d.png",
+          "ae27b571b8f6b90b9cbdd3ed80b9dffaf08bdacb65a63dd0a8ee765215f06c76"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/images/33_i13.png": [
+          "media/28a77d919de657a590514cf14bf644e8b57ba105a6ec04e306993d56be8061e7.png",
+          "9b8c9e507d1a197918053d0f272cf71138b26f79a25f4210d348baa931c77b2e"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/images/33_i17.png": [
+          "media/186ef666737c1f0529cebfe88870e28c26b74a0285b597c393e2418add880ff8.png",
+          "e41339d6d6a051eccb628cd351ccad3847a06553888bfaee92d890a702e2a2c7"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/images/33_i05.png": [
+          "media/00a0f5f740d87fe0517b4503e0f065cfb3249fbcc613aa512219c550d8fe5d1b.png",
+          "88f064fce58d59f5f5dfe96ef822aacfc516ea10c528f3df0cf289a22d4b5a75"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/images/33_i10.png": [
+          "media/df3677b023c457edb20056418723dad81dfdc46fd55ee0d366de2f85833c9708.png",
+          "0f5ab6596992d3e5839d347d9bf7a60c71622d781dd36bfb23ae76a46ce64820"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/images/33_i11.png": [
+          "media/d8bb65dcbc3e2bd7f61db773ee18ced6af1158a5ea2ac42ae6989bf687f7f83e.png",
+          "9f4e471c7c604456cae99504aa583639f3810a8df9baa9013795ec98a9c5814d"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/images/33_i16.png": [
+          "media/9a7d7e3b3037d45cb47d6d312251366831688d0917e4ae9042e11c6d8fd91df9.png",
+          "07c7059b62ae946cba5558fb9667be7454d13526ad280b3bd1888bc7bc69436f"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/images/33_i07.png": [
+          "media/0430eae425fd586f291de084079906b967d8382e9a4534da7e0e349d7dd98bb5.png",
+          "c9c1ea7f8ff6911794e9096a46674e47418928b04748ef1b4f7ad7bc4f21493a"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/arts/ui/storyreview/hubs/activity/storyentrypic_act21side.png": [
+          "media/717cc5b46c739f04602432097a1b6500ffb1081973958871ed0d2a9b22b027be.png",
+          "02f96a8d1eb78257af2b93181d86549e1e99f768f6d41b9716e44ff80d886b16"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/bg_cher_1.png": [
+          "media/0bdc8f54343f3765d6e64c25575a8025cf4ce0eae3af3bb99e38dedaa0ec9593.png",
+          "c973c8a66cec04aa42d0abfa92c68bb469b06fc9d357fc56ff2455ed582b16d5"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/29_g7_mainstreet_n.png": [
+          "media/2bdfec775d582094b1256a93712100b4f63978d139197f37a68a0648287695e0.png",
+          "1349b69baf53730e35cf8fc3c46d61b137760d651a9682cbbb59eed9fc435ab4"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/29_g8_alley_n.png": [
+          "media/d70b67dfb3053e41f26822fcf219d27695017681ba06eddb1107382152371f56.png",
+          "24fc4ca74f695b3ed0360c021ce17c23c720039c47d4c149452f5b17f9aff69a"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_523_1%241.png": [
+          "media/4a4a85d820aaf832a13f511898dfaafa3fc6adb82c3703c2601ba84236a7b62a.png",
+          "9cbf18d7913c4c00bf8d4838ad6979157afa2766386443f1819a1fc63acd1eaa"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_693_1/avg_npc_693_1%234%241.png": [
+          "media/85cd0b2fb02c22c39fe38eba2fe787afed22c5614b43c86f85a0359c3b6c69b7.png",
+          "59e75e92a9c770f4d6f4a615d8ab0c5ab36e50ecd95e4ce3f5201841b9305e62"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/bg_black.png": [
+          "media/acfed2308678a7a517e4e170aaf961d2251a5c018461ffb23906c494bb372224.png",
+          "367f5f0e9d8c871c91acf323f98ecda719e8731c854acb863b6f5d28be83498c"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/char_102_texas_1/char_102_texas_1.png": [
+          "media/15e20eb28cad71965bc076801f5dcd091d7461fde3fa7243621d3a74412fe189.png",
+          "4bd9c40887a3d33028ce7460f3e598c637dbe5b344a8168de732d92773a4d6c5"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/bg_lungmen_n.png": [
+          "media/040c2eac7002949aecbc170477019aaea0e294e6c2069636a8157a8cc8910370.png",
+          "a4f53ee44e416a300835cc39a5e1b6408f702e865be88f9bf39a1c268d81cb2d"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_688_1%241.png": [
+          "media/8823eb3a59bab7d0e58af4bc785fe69101f09a6930cc820f70541b024289ff48.png",
+          "34a9fcd1b2a270129beae2d8179e0d09dc5f465800a78e5ecfe11e4f672cf538"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/char_105_emper.png": [
+          "media/0ab6de9dc55c2692cce52c5622d5cd27618e03a10a378e2f57301d3ad99daf9b.png",
+          "a0ca1b188cd38794f932f97491855ac6ef3f2ebb8d8beecdc20c62aefa632b22"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/33_g2_srcalley.png": [
+          "media/32efbf46b4fb6d9a94f7f883e87654473d471deda21e72c9a768d0b63170f221.png",
+          "2f9b91b35a5eb56bdab02ff8e03029d5fccaa117d279103dbe12280569eca205"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_696_1%241.png": [
+          "media/e929fdc4de6c2c9cb00d44c73ccce596302b40a08073c4bf7fc7a075d368b7c3.png",
+          "4e1d66fd2bbc2583714dfdf2dd14e030dd022c88c36851a9487b3a0286ab9465"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_031.png": [
+          "media/c11d7af1b83faa468c56883035767af474321b073ac2287bc99b37ad4e311031.png",
+          "b98667db087d5702de9c968869e5dbc5b3849bc06e13a09b8c79e06ed9a14434"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/33_g10_smallrestaurant.png": [
+          "media/972bb68a3d173d9270f72463c4f06f13526699162e9b0ab4eda8fc67b129d755.png",
+          "ff5e00a61e8ffb1a42ba011eedc09b6127047d64baf040746a51804ca3f375a0"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_103_angel_1/avg_103_angel_1%231%241.png": [
+          "media/a91e1f42406733eb49a8ef3a17ac84a3ba06e3db33a653d35b6ae3b58f32b868.png",
+          "7969903f8dee74d5cfb871de0314c9acc5475722d6654e7fdc8c1d1dfefd3703"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_201_moeshd_1/avg_201_moeshd_1%234%241.png": [
+          "media/c180a33972bf56d949fca27cff3e6a2e893420f1f2e56238c129b104179eddc4.png",
+          "e31187b08090a08bf401c3d21b940f1318ef7818ddcae1d55fbc781c6d4e723c"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_201_moeshd_1/avg_201_moeshd_1%231%241.png": [
+          "media/d7f584f7096781dc67f20373cce51e43c6a456b3ffceb63f47e4a01e4ececb53.png",
+          "c20c9ac4ebd4de205c604326c6bd07be6e661113d0233c0c65642bdd70c1c7b7"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_103_angel_1/avg_103_angel_1%233%241.png": [
+          "media/134461a10a37dd8bf3601aa92c13feac7f73708b66d84e16328139d7ee11f877.png",
+          "aff5da947026d943fcd5c3f7495e07d56a79d31223fed10fbedc621758193778"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_201_moeshd_1/avg_201_moeshd_1%235%241.png": [
+          "media/283d4e1dc64e8c88a1c36c54f78046ed35668dd0b32122530ded2a9f5842ff49.png",
+          "5b9b91c9c73d84f280ef9f2f2ba468aef203aaf52441580a6574450f4a8126f8"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_103_angel_1/avg_103_angel_1%236%241.png": [
+          "media/9e81dd37862cbaf04555df046a83c5e77f5886052f74803052bbf83645fcf963.png",
+          "e9214ba3077187b6dc505fa12edc458a511bddedddaafa934e7823370620fadb"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/char_101_sora_1/char_101_sora_1.png": [
+          "media/488a6b8a71a9628ce9e1e36ec1b37dfd48f81c27939885fcf8cf3581f0a65b36.png",
+          "33f398ea9bc39c05a3343a46f7dfb0059b9ee6d88f5b014ae5871f3e59bf64a1"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_103_angel_1/avg_103_angel_1%234%241.png": [
+          "media/45532c2435b688866fc443971df59757ca21e46219f5dacf4a8116e9bf667614.png",
+          "c5fa6f83eb663c28f5667b8caf0e1faf811df84e2cd1740bb576b340b690cd6f"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_201_moeshd_1/avg_201_moeshd_1%2312%241.png": [
+          "media/b690276659066bd728511d3585bf5e098a6c6555a80e248d2a20fe5c74954827.png",
+          "a808edbd056004339c048acc32316d503dc2c8c6aad4f3a077da7cbe8e4144ba"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_201_moeshd_1/avg_201_moeshd_1%2310%241.png": [
+          "media/3862334fa743a02b5cee4a6fcce089ae176d4fdc8e6e957d4d9c2917334e3b0a.png",
+          "54234b11196c4d4f99518ea841154a770d4f117d09c5d9ec675d29a12a7c8a1f"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_201_moeshd_1/avg_201_moeshd_1%238%241.png": [
+          "media/38a8383112bf664b1bc2200667d9d0972048eaedef4cb7f7ddc28b1b28dc5405.png",
+          "e4e3fb6a686db257e4e7b442b6cf5cc0a2cb97cee34b7d2fee0d00f1e577616a"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_103_angel_1/avg_103_angel_1%2310%241.png": [
+          "media/42fbd1d4fce85c53cd9d72d13034468681274989d53f61e393ee4f414b37a715.png",
+          "7deb971cd32783f6ee4bacf8d0730df18035abd9fad7cd7c4f18ea9f5af00a34"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_201_moeshd_1/avg_201_moeshd_1%237%241.png": [
+          "media/27a66101cc504a58817c4a55163239df3d498d9930f14c80dd74aaf561318a1d.png",
+          "d39a780ededa3b6224f4503d557466bb086dcd21c317a7bb3ce44d64051b2483"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/33_g4_srctheater.png": [
+          "media/e3fdc37ea879cad5460dfc4bdfe279fbc29b4944b5a397d3d3042a017ae2e073.png",
+          "14dc9e707b5d5f0e06e9c51e620f92896d572e84027f5010d23fe1191d9b0979"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_176.png": [
+          "media/e5f2b43e04316dcff675275364ef35ae67a03a1b76a8b9c15a33e4e3dd0e10a9.png",
+          "67987611c58326878c25e2d0fb7332cfd1f814c2488155050e1fc1b72b064a9f"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_175.png": [
+          "media/119bc38b78f0ae2ee4cd8913f0f3060b37d125d3a4faa3023d9df746e53ce32c.png",
+          "06da4d723fa9df429375cfa83e834fd69ba83c4c4fb32bc673c8f39e7474deea"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_685_1/avg_npc_685_1%232%241.png": [
+          "media/fe43de2dd7a188e86ae0dcdad796b109cbec7751b3a74e01bdeb4624096d79ef.png",
+          "cd8512eaec613133cc4b97efb3c5d64dfa1dbec9fc43fab52d058b714346e557"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_685_1/avg_npc_685_1%238%241.png": [
+          "media/40fa160cfd6a59eff856fd91df75cd3a55c507e9dfc0484681f326787e1598e7.png",
+          "6ee064093d66bf014825d69314b20808bf872daae9df91323d96865fd8283428"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_685_1/avg_npc_685_1%234%241.png": [
+          "media/93c916a9e6baa1f88b666cd14647c6b25708c37dce252fc1c2cc3c62e8bf5648.png",
+          "40bccd4d58e137de83ee3845471ce2222fa2949b2f3af37ec8689fea2ebfd2ba"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_685_1/avg_npc_685_1%231%241.png": [
+          "media/a5cf81f560a7ddc47faf0c172c8358c70868a989d7c27d344c90a5b37dde0b0f.png",
+          "41438af00950c0cda1e8ebd571961de6044a47f02637e43b15850f6fc2c644a0"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_698_1%241.png": [
+          "media/ac6291a68c74d2dc3a7a0767582b5e7477ac8ccbfe4b613f05bcf59d3597d2b2.png",
+          "47592308d912bc3482b60953f074cef8d9500fa955bf237435b2879c9c168d66"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_103_angel_1/avg_103_angel_1%232%241.png": [
+          "media/ea5be9d8ee55bee61a7e40c4daf69c26bc2a116b92ea3dfb2f104259169a25c4.png",
+          "bd326ee614133ec3edf34fbb5f9ea0b918079a5aee47a4f07f6eddb9ad802825"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_201_moeshd_1/avg_201_moeshd_1%239%241.png": [
+          "media/af9dedf6cfdceeb3dff1d89018ea62bd5251a794c6e6ead28626c09fe036e63c.png",
+          "0e5d1170dba00c91400194fa8031c696477538874a1db1bf5d69f5deb16cf574"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_4065_judge_1/avg_4065_judge_1%233%241.png": [
+          "media/b4042dd1e85a93c02b53f0420e27abcb11543bc7adb6b6fa76cf98b214933ae4.png",
+          "8bfa39436ad3f8f3fb5b64bf2383261572a89b759dee096861f5d6eab316e2df"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/char_empty/char_empty.png": [
+          "media/2e9cdeb28512b66e4b2e655579e558a8654f4477ebcd4078b2d870cd40cb6da4.png",
+          "e8eff9d953816a1165cee9a53626c3bcd3744fe3109a92b23f4f58b715c0fad5"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_4065_judge_1/avg_4065_judge_1%231%241.png": [
+          "media/5daf052ddc325d756823a5654257efce30f1ba9903e1c99e84ad05902543ab55.png",
+          "f3d60d661838bc4bca142274282382b64af8361669a51d03008ab3f48a40b9c9"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_4065_judge_1/avg_4065_judge_1%2315%241.png": [
+          "media/9fa9d555b9895eb37c9d1eee370f60de417a4e1a68e164b6f2ee2d0dc8262aa9.png",
+          "79a0eb5bc0ed8031c9fde1dc2564893b2738c4314729bfd9738a9117a6aa2e15"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_4065_judge_1/avg_4065_judge_1%238%241.png": [
+          "media/8525a738d5c44ca6ddb3565a2c51d757602a0052a26228efe289e0e49e436ece.png",
+          "8f998ef92501849ed22a12513084da3c79c66dc80b68196ce8a3c63b92f30cbc"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_4065_judge_1/avg_4065_judge_1%2312%241.png": [
+          "media/8ea9108711e7f410752db9f73a3e62360b1a8cc20662a5895c51b28e2e9bfe82.png",
+          "daa2da826880e3fa4763f389b9f6fb5bdf3f5fb2bff1f20816a664011345d276"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_4065_judge_1/avg_4065_judge_1%232%241.png": [
+          "media/cbe0017ebe1f46908b32a855190cb198bde4a3d95d760084a62a6f388e2d535e.png",
+          "63c18085b0262ebaad627d1ea43b3b63dc248281ea4f8941eb488036d53a1403"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_201_moeshd_1/avg_201_moeshd_1%2315%241.png": [
+          "media/c1b508ea5249f22b2a3e6b8735511423525ffb7d7f557e5940594e319102eb34.png",
+          "38203d4a4ebee43b096bac97fc65b0f0bc6369720283a548ca8ff17c04b1474c"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_4065_judge_1/avg_4065_judge_1%234%241.png": [
+          "media/70dded9b70695f5d6167065602bb21a32d1bcd6fb5586bf446063b443db82f2f.png",
+          "29b5cf66545477beb53e027c016ad1b6820d2c0405326406a39ee99bc81fa7b0"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_4065_judge_1/avg_4065_judge_1%239%241.png": [
+          "media/3cec711a8f920d025847fe95af9d5045394ddebe645f1e4958a3b648200b838e.png",
+          "b149034d7021ba7288e43b023d04345c3517835ce87c78858d9a9fd2648fab93"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_4065_judge_1/avg_4065_judge_1%235%241.png": [
+          "media/146e56daa403a77e7ed6c8b02193a5582c981f76f905b8440c863b21cd5241f4.png",
+          "4da275af6d4beeec2c50513c2cddc0a44d2528586a769e541925eb245e46a7e5"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_685_1/avg_npc_685_1%235%241.png": [
+          "media/f0800647811e55ba66a38f0b3402433906eceb4e3cbbe7ef6fc2cd310bb87867.png",
+          "708abd16398af011110bc1a1e14901d3ede5168663cd830613aa5d8794983d72"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_103_angel_1/avg_103_angel_1%235%241.png": [
+          "media/b95632a81377cfe69562639823e8fdebf4196f4f8ab0f1cbfde6dbd4200b90e0.png",
+          "4400728af6e4002d439945029b1cca2621d03b27fca0b009a21a16ff5076f4ee"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_201_moeshd_1/avg_201_moeshd_1%2311%241.png": [
+          "media/e44ac5573de783469a62bc86cae25a73d1090457edc78cab5de1ffb6c226b863.png",
+          "37b33090f89a0cd627f7a0e5bac59e2a4358945b69d1c6c8c92371f90d8ea140"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/33_g1_srcstreet.png": [
+          "media/ee34b285859703715da4335eef0b45d41556f79ffab23a056b4cbe9d3dc72d0a.png",
+          "1ff624b03a772265fdc80066bfa5f3f4b7cd9030a2ff9469c43314d3cfad17eb"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_541_1/avg_npc_541_1%231%241.png": [
+          "media/ffc669707e83ce6855e001ed28e16951f258d34d62808eb31d7d849d4d3a57b5.png",
+          "c5e158a483081bb44e8467a45c4ecf3fd705109fc51b4d0c08fce769a9f903cb"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_541_1/avg_npc_541_1%237%241.png": [
+          "media/04b528f3d7cb28b9cade907db95b74574702f77bb77742d53cc941ed41347b7c.png",
+          "11a1b3fb4d2f4b45682a76e72ef608993a36e065674ccbc1438ba3c72ebaf6ee"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_541_1/avg_npc_541_1%238%241.png": [
+          "media/c0fb3a4d1a06ad9f9214e9a784cefd40825ca54b8fe73610a389f0165c5b753c.png",
+          "2040cd1981062f124beab9bf235a3d5af4d756368c09efad34b08a8129c3eea1"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_541_1/avg_npc_541_1%235%241.png": [
+          "media/b18de8c800a13c2cba1a29c9d9d73c8d0f9edfd310d741f66e5b529b9c629832.png",
+          "bafc523f6d4411fdf26d6daea849630b3e42f54fca97c5db9446a14f756baa1f"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_542_1/avg_npc_542_1%235%241.png": [
+          "media/0408ada52999a161c004a4f4994ea333a1b48d2578c202ccdeec6fc68de413f8.png",
+          "46c228acba96937a2e2a0f864707f98c9f9c625d29a0508ea6e0e62a8bebabfd"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_541_1/avg_npc_541_1%232%241.png": [
+          "media/a37e816df2a2ecb48ed58048b6c86e34cc87c7bb55c10b4438080e555e3bc981.png",
+          "a950db31b4c7f6f249c94d672cfc585e085524bb43fb3fb329e2c89252ef499d"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_542_1/avg_npc_542_1%231%241.png": [
+          "media/37f11d86e0e16693421422f097e4c8f2464747d474ac59ba9d48aeefec7bacfa.png",
+          "574d03f2807ea635a150fb051e58809bac8fece7b2b9d9cd371b7f074b654546"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_542_1/avg_npc_542_1%237%241.png": [
+          "media/27f0129e2978954ef57d70e67bcbb9effb4ca6afbfcec269aa738a392e35dddc.png",
+          "64b5c7dbdf643a173eef4cd2e61dac8d693c1f77b45a4c876999657aac33dbd9"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_542_1/avg_npc_542_1%2310%241.png": [
+          "media/9d53f2285317c7631279643542ec8812cb7fcf75b298d7474c28b3fa9b0372b7.png",
+          "9f130eaa1f07abb69242315017d6a459ca53ee8918223300f60b824e0a773122"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_542_1/avg_npc_542_1%234%241.png": [
+          "media/c6ecbb955cddfefff1de83f1927a8527a26f348c483e52f5bd8479a268d3a57c.png",
+          "18c9035423742fa23f98fc3fb0ea990a56de7ca8d784a1df21dc076ed3d020d2"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_542_1/avg_npc_542_1%236%241.png": [
+          "media/ed3f9336637899d003d99c6b5ca2aa87bc80bf376c155ae6ff6c40faed48953d.png",
+          "771b2334fa53bdd67e55f31c3562c460c3a111af21e388e58eabfb1ef1d9c439"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_690_1/avg_npc_690_1%231%241.png": [
+          "media/8b2956d5de540b47a2e3ecfc0a544b7d3dab66dca3b178b3f405486b0d6228da.png",
+          "81d971581d927e0ba01fb46e4117e5f146313f0ed4a66f0e2170d42b96634700"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_690_1/avg_npc_690_1%2310%241.png": [
+          "media/14d5acfcccb33e5aacf01f385ae552ab5770ad4ef379cb521de88b2fe9be3939.png",
+          "3eea76714bb1aef4ad6691ff9cb6c37b3ac9a81eac2578e6c584f155ad943940"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_541_1/avg_npc_541_1%239%241.png": [
+          "media/cda8be81d0b70db494abe86e1378d1f3241dfdc8ed6641e779d745a2ce35cc91.png",
+          "91cc03967f3a82760a89a1bbc3bbcc211cbba245bda785e237163e62df5c9e47"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_541_1/avg_npc_541_1%2311%241.png": [
+          "media/122bd1863d79d1fa928bf6570f6fc4d737fb530fdc1581aaf3d075124c3f225d.png",
+          "3d7811d653a6eb3dcd9c25a5ae5cfb711237d2ddcd2b79b1dc581be101259c8a"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_542_1/avg_npc_542_1%233%241.png": [
+          "media/06d6d10c5fbefaa0a89d8062e66eba2fd07a026b8045f63c4ed8f809a2f875e9.png",
+          "d7707d56cd90dadb540a0d53002f1b1d0a6ef70d796b4ea55ac7c817c819ff7f"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/33_g7_reception.png": [
+          "media/9a7a81049f0ad0cb201c882de531efc46726fe6fa86b1663344efd9b83a8b95e.png",
+          "9c17aa0f83e2413185e4777866feb0ee3a51d5f55d4f4ec27dd9eb987677ee01"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_686_1/avg_npc_686_1%231%241.png": [
+          "media/553e635004f76fa51a671d48e9bd8f75aeeb5eb6b849abf282cbf9b4f06e68b3.png",
+          "9735acc7c1b462b3a48932bf2eaa0f3677a0f8d532b79c6ee89ed40674894aa7"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_686_1/avg_npc_686_1%238%241.png": [
+          "media/1b85253dbcd071bdfd7527864e54233acbe10a2fa62030fdd082edd0e0117699.png",
+          "886d146087685fde637320e67207079fdd4d220dc65882b80f1f75b8f713f0c2"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_683_1/avg_npc_683_1%239%241.png": [
+          "media/a48cd758ad637c17cb2971333a8d8ca6aabd4dacbda2a7d4635d9584d706a97e.png",
+          "819a974d140dd9d3ca1a639bc2086562f92a0912e3964b2384073f8bf359ebbb"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_683_1/avg_npc_683_1%233%241.png": [
+          "media/e299dbe8ef681c5f705d3b4a167023c1dfef279e4e09e9a15c4ad34d914c7a19.png",
+          "6850d3c92d917e3b8bb496a71743f787d9f759f0a92a77358e5b7338d5f2e7f2"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_686_1/avg_npc_686_1%237%241.png": [
+          "media/0280ddde6e1a4348f81e3563c97fddcf1ddf2137e5a1945fbb35355b41050f8d.png",
+          "0092a7eebf49cf151b4038e927e79a83ce725be06dc0d9f1c9fab7616494b045"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_683_1/avg_npc_683_1%235%241.png": [
+          "media/60b8ad3d5d67427100273242053d411b71ab97cc5a8eefa1ea7d3ddc78a77a22.png",
+          "5195d12da5b736a38279639126d56447aa4112d3d978459720dd1c956d4a9957"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_683_1/avg_npc_683_1%2310%241.png": [
+          "media/d43435c2e48ef0ebbcdc382fa4e36a6009b0f05a2c385297e5066750ac78f6ed.png",
+          "c7680227c2aea08daa5d0f361ab7a915b29befb12fcc12eb31643c76b48a8f57"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_686_1/avg_npc_686_1%233%241.png": [
+          "media/e5835cc4c3b168a08fca73afbe5ac374c6c6b755681307512b919e95ceb2bb96.png",
+          "d4bae7fe02bd6588a0bc1ed38f47cd8fb063cafa7694b35b3ac05c8ceda2532f"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_683_1/avg_npc_683_1%238%241.png": [
+          "media/fbeb70bb06b0bcc8bce5e1a6b00dad42c62ab9c9beff417ebf8099a10a802057.png",
+          "10be3c7b6b7f06bf373fc8e7dfdee342914c0419fe4c4302bcf86d0b771164f3"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_686_1/avg_npc_686_1%235%241.png": [
+          "media/f2573f5798472e109aeb80df7647f1bf6e1d48769305c032033a9cf5e03e3ef3.png",
+          "a003b9bd8da0e492ff27fd6f30275532f6a39aadd23873ebcf4699637ed374b4"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/33_g11_mansionhall.png": [
+          "media/f8a015156d58405885afe4a237cdb9a9e85f3ce69345a76f581d27fe21fab818.png",
+          "f5295dce8d04ae5f7792f7404b2ca697037d2c7030f8a4691eca5854067be46a"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_427_vigil_1/avg_427_vigil_1%237%241.png": [
+          "media/2f8c8875bfa3d17ac8cc6028daf72ca7f04fb3c131c040af97c35d42f003a5d1.png",
+          "45da36309f2d7a11fe5f6c32db97f95829ed7cef1949d3c8126e853455e2b4cc"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_427_vigil_1/avg_427_vigil_1%231%241.png": [
+          "media/ff6bb4058b19528db243d2dc647e0e2926e1f4b78fda44c1327ebe3f305b58ca.png",
+          "1d72acdad9f4e93356865b2ec98e309f3f15a7400124085c908fe15a8a1038fc"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_427_vigil_1/avg_427_vigil_1%236%241.png": [
+          "media/b0fc06c35d792673febbb809f73b5adf40507eda94c3ad49a953637c78a3f951.png",
+          "47ba2c8b9155ed450c4672acc8904c556ecbc63a74fd0de1cad67c976794f058"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_103_angel_1/avg_103_angel_1%237%241.png": [
+          "media/1fd4a697940c714f546c4d25c2b3ffac2de4202f58a7c4201d3393eaba011a68.png",
+          "0ec5763960f1ace0f30e9ae1cb444db8dd6141f4a7b1391c9d78b71d82f2fb61"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_685_1/avg_npc_685_1%239%241.png": [
+          "media/5e2bd89f09450e721aef86f55931916f3505cca545ab44dbb1f5d32d61bb8546.png",
+          "35a1abce11b0a3eaed49cb019ec71c5f4ed5a7662d681b5a4519dfc258d311d4"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_427_vigil_1/avg_427_vigil_1%235%241.png": [
+          "media/a91a9d1c1e9f5ee9bf7e8c7a1dd7c24e544767f9339fef99f50043db3e3e315d.png",
+          "eed6ffd33aac5083ec02d0d47c73b6a98b51e0b8b63e205744001088d8442b7b"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/33_g6_newtown_street.png": [
+          "media/1a37f290795ee21734e1f3c8a343fad72b1f6252fc68b091b9fa9143105b2713.png",
+          "e21f0bcb132d4786cf1c397e6fcde8ed958021562ea09663b5fee11d199254e2"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_1028_texas2_1/avg_1028_texas2_1%231%241.png": [
+          "media/fe6ff669a3c5f7b0ee3601b306d64902179179c7d4c1fd2c5b2afcab23ad05cc.png",
+          "510645f2b37ed460c5ed682a4c5e4d7f0dc9ab742ae57aac3b7ca3bc2b558bc5"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_1028_texas2_1/avg_1028_texas2_1%233%241.png": [
+          "media/84163ead790f92e651a1e6d3a852f3c4c5dc2b014416d8614cc19da8edaf7463.png",
+          "1fc9fcb7d0f127af211ca376928a82dda137fc004718e118793cc0b1c3b2d494"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_1028_texas2_1/avg_1028_texas2_1%235%241.png": [
+          "media/350ed93328d2c68b1e6a42775f8b82ee0826b0b033f859218a822b08e6ab87ba.png",
+          "c298d0b05a960da5b8c06b2db784ff5d6b8f402d4f49eee584cece51a0fb7cbf"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_1028_texas2_1/avg_1028_texas2_1%238%241.png": [
+          "media/0d362c2592c308a0e4f31996d908ef5a668b83b970df1778309f61de79dfc0ea.png",
+          "bc29102e9655d145a69f589569d8eafd5903a261b7ce6f4e02fd66aee292882d"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/33_g3_srccourt.png": [
+          "media/6cd2a696a181a23bb3b3461707f9d24462f1c328ba35a298c196f4eb4c45824c.png",
+          "cf0fcf67a813fba64552a21e32674ce85582f9d6b49bd341bc0c09906cfc274d"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_697_1%241.png": [
+          "media/d1fcbf9a17c79c39bd3c83b3dfd71cc53aedeab5c03253a0554d10904c8d289d.png",
+          "3ff41ecb793896d0743039064e51fe03f781afe815734e7d5efd0ca6b62dc9a5"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_4065_judge_1/avg_4065_judge_1%236%241.png": [
+          "media/e1684e790d256181110e619518448f4f30b389bb12bc4b1c53709f7d0b64827e.png",
+          "00a0d5b995ebc6f98731ac9ad22d375b96d88beeb080a4e28f6f07eb63916352"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_103_angel_1/avg_103_angel_1%238%241.png": [
+          "media/ea7a149a9e502375f10aaa22be0e63f7fe489b27f85718b819911c1ccc143b89.png",
+          "30c433da87289c12c9d2b7afa39d543de41c68e11d0b53bb0a7f3596b8f21e05"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_201_moeshd_1/avg_201_moeshd_1%2313%241.png": [
+          "media/e0212f9e8934c49054a46bedc10df0e260020fd33a1470eb5ae7beef41ef44f2.png",
+          "4c7f66d517fdeee5ef5ec5e086ce39b2e5507aece6b7c7f663633946d09bd08e"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_694_1/avg_npc_694_1%231%241.png": [
+          "media/41ff2b2f3bd5076749fad974c429b581f8231a1f4f38fc8b276d87215aa3e577.png",
+          "a32fe449ea143b2a9b63e7b51013de79650f1710866a67ac32644e836af269b4"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_694_1/avg_npc_694_1%235%241.png": [
+          "media/743856840f387411607267c658acbc9d067099ad718a8190e72c473db3a408fb.png",
+          "a32fe449ea143b2a9b63e7b51013de79650f1710866a67ac32644e836af269b4"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_694_1/avg_npc_694_1%233%241.png": [
+          "media/45910257b46d5f9b67caeb78591d81421dc2e457e3f0e8b3aede2c562e32800f.png",
+          "b1a6b6b2009615f6434f3d547772b8e8c0bf9061a56ac76a9170ab58e70eacf1"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_694_1/avg_npc_694_1%234%241.png": [
+          "media/f11909038509240ee33666ebda7e1e18c93b8501cd2213f7bf16fc941c334794.png",
+          "6c7426d0fe05882467d746593a5cebe0193bd58e485098931e2b3421c4eda5ea"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_201_moeshd_1/avg_201_moeshd_1%236%241.png": [
+          "media/a06465e4cb488a6f92f43d8db6d7f2118f83bb143f177ecddffa4ee069194203.png",
+          "ae118981320b7825c6fce9be147c68df4a4250677a9524b1e8435475c359e0ed"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_223.png": [
+          "media/803ef9de7d70594065f2cc0efc0c32c019cb5246878a3cf793d40218b869853e.png",
+          "53e9b84c94bae72c7ebd8167d0796efcff729d7e9c6984e6132d4a6b8e503f96"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_4065_judge_1/avg_4065_judge_1%237%241.png": [
+          "media/61c343e23bb79f877bbc1597de48a730623364e6d43db51a728cff5caefb0ea6.png",
+          "1e83587529cf6b156de6f2ad68de6a59516218b949bccace8156ae9c6324fc4f"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_683_1/avg_npc_683_1%231%241.png": [
+          "media/0517e140761e66f46fec7b4798ef48a8fa6c2186ff8be82a90c3b3cd0f347f5f.png",
+          "9e9f407e894d22b2527e3994b4d02d87412ebf289944bfd8850d4e858ae091b1"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/bg_bar_1.png": [
+          "media/57af8153115c0e25ba1ac890607c1eb5d2d7f0780dee01393fa89ff87893d87f.png",
+          "20e292fad68c4e23412ef6d85cec3f258850483dc87a18472239b6e25ec9f961"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_690_1/avg_npc_690_1%238%241.png": [
+          "media/2e8e9a49e2da0b8c33671fdd9aae3af2a9ec32b816f66e2073c953d51fc01e66.png",
+          "bde4308df37fb888dfdd36cd9bfb79b2e4771e0e7fd5fefdefdec706c9059a77"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_690_1/avg_npc_690_1%239%241.png": [
+          "media/45b4d9157f72c14f24f247c10b435f1d9a713b795c95addfd73b8ba38c8a40f3.png",
+          "47a11a5033cfc9db0b2c7eddb0f1e489ca35bd02b40e0ff7f831427d3f9c69ce"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/33_g5_srcpark.png": [
+          "media/55f89f88cad9d413c1755e2abf9729a7aa4206464508bc59ea467806f8a3475d.png",
+          "bbd4d899f593aaec620a8cad46ddf6349087acbbbb3631ab370223e300388c18"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_689_1/avg_npc_689_1%231%241.png": [
+          "media/878de89f66e81f0c5f016238b0152c3a8ae059e071e96c320485ce88c94aa60b.png",
+          "c0cb0ced50afa62e0117624f507c2febeaddab97b43b518951c765ce268af9d9"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_689_1/avg_npc_689_1%235%241.png": [
+          "media/89c7e8d098f4f2fb7db60542c4b3f4e7366d9ced48bdca62f3ede88741236c4f.png",
+          "49bd0075930ad5efd152b88dd9a514a5dfa071f9424dcf854211259b218a0d22"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_222.png": [
+          "media/5cd5ab8e11d43f34c5e5d1faf10fbbd8d2cf46c46fe24279457ced6183403c90.png",
+          "b6f8e971793f5b27c2e0f865113f24226d358226734b4cd0227d9c185b76a73c"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_1028_texas2_1/avg_1028_texas2_1%237%242.png": [
+          "media/dbfcc8c2be868fc6c5279b654b5199ed4d69cac6e11fe3ad4210ad5422670e93.png",
+          "fb1bea4c80124d3e298d2dd29977ed126a44ed3914a859d192d4b402abc47f29"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_1028_texas2_1/avg_1028_texas2_1%237%241.png": [
+          "media/e9a5f70f1d9bece1d0aaec67ebe5e8551fc51eb137e2cdce48496c847e2b1a7a.png",
+          "9ce6006fd30999e0d511c4ee8108205a9058355b526d3ac8752a4aa81ec5e105"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_693_1/avg_npc_693_1%231%241.png": [
+          "media/49a6bbec4a452cec8c7094503f82e75659259a9664ea5fb7469d17c51c533d41.png",
+          "dfbaae9f185e740229b762c949a0dc1580f7bfad369b21ad4e02db6fda359922"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_693_1/avg_npc_693_1%236%241.png": [
+          "media/5eaafe0c2b3f70a33f256b439edcc46bcf6c30caace75ee4296dd483624b8712.png",
+          "c80603bb9767fe7d811f569312a25dc233870630261cfb21b923820f7c9685db"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_427_vigil_1/avg_427_vigil_1%234%241.png": [
+          "media/22dc84fbaea41de60caf98b2728cf0176a7cb5451a650244613e81648bae1287.png",
+          "8a09e9f02ea7d211e927b71de076acde26a60ae843782176f84355ef3541221a"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_689_1/avg_npc_689_1%233%241.png": [
+          "media/a7dde43989622f1048eb1d8f2d0e06def72beef6d3b37d77af8aff902f90b2dc.png",
+          "d883d7f4b103efb272b5161ea31ef45a52cb23a6c328ada9ac3b929bc7791869"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_695_1/avg_npc_695_1%231%241.png": [
+          "media/cda8d1648819033f9ed2aa56cc091509901460f0382c8b49e37982fde85d6728.png",
+          "15d89f5655909b2c5af57c35bdee998459e646cceb6efd50f8dfa9e2f0859b9c"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_689_1/avg_npc_689_1%232%241.png": [
+          "media/e76b3ef3cbc2cd265f9d214ecfed2b19cf8ed22c762c67ad78773144fa41d449.png",
+          "bbd96bfaa5776b9e91bf07d44a263ac73cfb5cbba92dcca3150b834567882a84"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_542_1/avg_npc_542_1%232%241.png": [
+          "media/ae5f8dc0e913f71c5db9a096f144dcd05afdded98f2453ca9230b94ce3d046d9.png",
+          "47172fb806ac27bb7722169b72a5e6d4395e05ac812d035ba7f292bc00668646"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_1028_texas2_1/avg_1028_texas2_1%234%241.png": [
+          "media/9c665437d887cf988903f09b05c76b4c25a26c88cd237dcc44556378e5f8c5bc.png",
+          "3a344ecab439aed5a39156e331bccc45a098a04f5518dba4e147eb4652e1bdab"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_427_vigil_1/avg_427_vigil_1%232%241.png": [
+          "media/c028d72669927c014a38de6bcbc7b5a3bab90d1a497e516caeb21b498a95f799.png",
+          "11a55a940676691c5b6a8c9acc97d5ef67e9dae5ff5d70f0b6b2dd16891fa6de"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_1028_texas2_1/avg_1028_texas2_1%232%241.png": [
+          "media/bcd8cadde543fb3cb4a01c66c9044787d1d6bbcbfb47f54659a8493c072f0e7a.png",
+          "e5d72ce23458d23c3543744bbb2b689301b52e5d80e3c8b0a5d8465c2ccc3240"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_695_1/avg_npc_695_1%233%241.png": [
+          "media/75d822962227e5898701732c58597bca684886d9ca9dca7e7849b01495813f1d.png",
+          "37d8b0a07aafda37fe614336fef8846e1eb02b98cf857c28b839cc62c1629e22"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_1028_texas2_1/avg_1028_texas2_1%236%241.png": [
+          "media/1b0d71a3802022cf1fa9b647ce688b124768d3965419ec67f9d9d95aac5802bc.png",
+          "cc5e25725fbf9ce2c5b2293183aeac68d6622732c8fd24469e6b7deab3e9c43a"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_690_1/avg_npc_690_1%233%241.png": [
+          "media/4892cd03168022f0e0e8cf15eb2cbf6aae0694223c24a2f2269f30f7ff0234c6.png",
+          "04c985aed4a52899fc5f89a69561d65241c988fdfa6463122fe28ee18f27a99b"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_690_1/avg_npc_690_1%237%241.png": [
+          "media/c4d34eed6fc853649c17f0758748fada5901088a241d2ff796b98a0316e3bbed.png",
+          "a4706ec724b7b94f511e915d92b15afbcc37d00e7e4cc97190ea10ab330708b5"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_690_1/avg_npc_690_1%235%241.png": [
+          "media/de307c0115350695646d1cbeba253a7f94e9c5687a655af44643827887af92fb.png",
+          "97504b0aca98c7c87569300bca114614f02502e54e9e79b15c24b5dd0011219f"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_427_vigil_1/avg_427_vigil_1%238%241.png": [
+          "media/4ca9d595b2e507c153b5a973526d7c1b0def6be3adfce407308090eccc3dee3b.png",
+          "85c4abbb18abe12369968db12475552ae0ba6e2a6434fb2be513a376ba38d99e"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/bg_cellroomb.png": [
+          "media/55c92d677c063c2d94738af2f02a99a63b0715a13f976ea52c2447eedd8d8d69.png",
+          "1a3ad3b240a2aeb5c38d00c38d701e03c85b8c05f0617d5798c2f32e3eeabb22"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_687_1/avg_npc_687_1%231%241.png": [
+          "media/193a6b44d4cf551bbdbfdf1dae4ffd5c73c4297afd1fbc40a0a8e8962818928c.png",
+          "4ff6b22ff6a51cbad8e5eea566ace6ca4e3ad62fafc02aecace0ae27b2c37e7e"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_687_1/avg_npc_687_1%239%241.png": [
+          "media/65e40b891e7c38f65480aadb57c7480795fa51c65f4158e655e3fb77c89e0939.png",
+          "b710e6493adc3657afe95ef9a7a70df2c0e0387771c205b55f9503c904064d4a"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_687_1/avg_npc_687_1%2310%241.png": [
+          "media/f8654ab18cf75f960a765c899f65198d293076c71f38d7ef15e2f311629c259a.png",
+          "167be600c859116e9489da2893e6d507281c95fe16be21d12dda752d3e0336e9"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_687_1/avg_npc_687_1%238%241.png": [
+          "media/4647fee595093894ce8b976582ed76d210348dbda96d3e69532cf4c299fc1321.png",
+          "2070fb5373ebc125738ed61760fab62e9f655a1d15599b0a3a331d2d803f9085"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_687_1/avg_npc_687_1%232%241.png": [
+          "media/67c0565314629bd7698ed075f90a2b8cdbc3171857bbd7408e5483179d60800d.png",
+          "48d5e0663198a9a2c067fda67b238d3939003182b7ff6358369ddb53735ca7ea"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_687_1/avg_npc_687_1%2314%241.png": [
+          "media/e0c509326a28b7eb8164f8469524a2b1c041c963602bf8a10bb442d9b7569620.png",
+          "117433158c559b10b567825d330d29163ea5f4a767415752ad1cc10b6bb8e62e"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_695_1/avg_npc_695_1%236%241.png": [
+          "media/a06868709c1117f17e7ed94bd56b21634cb85ff824f9cd0567ec5459004be686.png",
+          "79705dc9343416a0b2d9c9882d0100e13189674912ec7aea39cd7e69a8c06b33"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_687_1/avg_npc_687_1%237%241.png": [
+          "media/55b7a10c50bc92640ee188580aa500ba9ca962bd0df4a6a5b0d098e65af2c4d6.png",
+          "0167711e52f91330c04d2fbd0eb687893a8b88bc1d70c4d9fd7b01f7ca3c26f5"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_695_1/avg_npc_695_1%232%241.png": [
+          "media/f53311d3ce0c8401705ad72232091304d4e2275b4f2929933586dde056ab7715.png",
+          "066909bd7c4a52e09e6ebd89b598ad1823155f871e8e457db841096501bdb4e8"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_687_1/avg_npc_687_1%2313%241.png": [
+          "media/10c1d6b9ac66dc5be542b292410d5cd5a081bdc4aff85fa761b66986911d581e.png",
+          "65b920d2eaded360f13d9fb9ddadb99a63473ab5b598fb5b5828a376b32b1e45"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_687_1/avg_npc_687_1%2311%241.png": [
+          "media/33488b71baa2d8e1b911c47d4a755dbd604cde43bf27cc1c0874322b4bc2a843.png",
+          "54048f72c871a04264724471055c273fa4eca2400af6faf4cc8a8b4e0be1ffe6"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_541_1/avg_npc_541_1%2310%241.png": [
+          "media/6447a5b15a60e5b671f2b601b6de0543e8c74ad3378eb5e7dc28f51bb1c510e3.png",
+          "d795cad303601e30718d69b7fcc53f8b56efb16af6adcf336812f54fed663ef0"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_541_1/avg_npc_541_1%233%241.png": [
+          "media/cfcd2cfbefc03d3a70306513b70fb70a04c5b0ff7dc8b2e538be7c7656235861.png",
+          "b9ac5324b961a9798994fa381192cc5edb12cb51cf13c78af74db93c84f18ea5"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_689_1/avg_npc_689_1%234%241.png": [
+          "media/8fb1b1bf1ebd3f61641be36c7d9d817e5bd1190fd7699bca80841b7cd80ab8f6.png",
+          "5b9458423d0c969d7c2a444c0a009e6f55d425a1595d90ac5765153f3ce15be6"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_4065_judge_1/avg_4065_judge_1%2311%241.png": [
+          "media/9728cada3e105f5beae354a6a2199b9e16e07fbe0a858b8d1518877f3a9d992f.png",
+          "103e0bd1ba3119974e7d918aa69c08a33e50b22ee003fb5d354543b5bb7516e2"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_4065_judge_1/avg_4065_judge_1%2314%241.png": [
+          "media/c43255f875180301aca0f9df5c38664287488392f6367448e6c7648545c5e57a.png",
+          "1690fe9978068bba8b65fcfb22fb3c7ef43913ca1a891148b59839b62a3dc106"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_684_1/avg_npc_684_1%239%241.png": [
+          "media/9133a9ef2b613b6c72f2b4216e1f8a4727c1715fab2f69b38f98ad29cd55dace.png",
+          "8c0b8cd37d07da775502e2a4960353898c3dbc67b71e51563fb404b6acce6ca1"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_684_1/avg_npc_684_1%233%241.png": [
+          "media/b8adb3bfd5d4ffc2bc28042cc3c21d21864aed9e46db724f8ec0d3155bd5029f.png",
+          "1bad31a38ed6d811a766301562d407c517e3b8a44bf2d17edf7d4022b519bb63"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_684_1/avg_npc_684_1%235%241.png": [
+          "media/e546498dc36b909f5f3041e7b75fd27ad02433fc8893e5d3e959cb95dd58040e.png",
+          "5dbc4f572fe0178662cfc0689d25abe18dd5a80dbe161276e085c0f7bda83170"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_684_1/avg_npc_684_1%231%241.png": [
+          "media/bca84e9bb84eaddad0931cd59c7012079c037195bcd079d1aeed4d55007c4ad6.png",
+          "f3ddc92958e717ba5d9c6cffaef72b959fe958a43073f7e1a7b439fb6b616e3b"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_684_1/avg_npc_684_1%237%241.png": [
+          "media/6bb28acdee8b63f55b5164b8ee2c412456c39b9e28bec7e6afb5377eadcae5af.png",
+          "023b50bc0262f2f02254c8729812d2870c825be7acb03d7edf3c8cff125eca3b"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_695_1/avg_npc_695_1%235%241.png": [
+          "media/ccc1a662554a1e7282eb140946327470c7d43f0613ef533a482bf9f47947e6b6.png",
+          "02dbd278532ea73f9414440f0fe3681e44a71a9f08f4459734be8384a47d233e"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_684_1/avg_npc_684_1%236%241.png": [
+          "media/cf1dfd9e51ae0949de7ff8f8c845eaee6887e3de68c996bd8aaa919e3306ed1a.png",
+          "d2ee74b6409c2dd821bfb728ea27c0f42a5e699d4c7e7ef794cbe9ecd4d73514"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_685_1/avg_npc_685_1%236%241.png": [
+          "media/6616633691bbba146118783b97149293dcb1c8baaebd79d53bfb61e0eb6bc3cd.png",
+          "c7447bd265036a7abccb25fd19fce8075d95c5efc780fc9b9ce8b410343835d0"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_684_1/avg_npc_684_1%238%241.png": [
+          "media/7dc616d3906e8f9efee21f706af7d06777cb4fc09a02ec9ff1299900223cc405.png",
+          "f7bc3a414efb24f8b7767edeac46de37e850a5817977b27e4ad93b34dd5b0821"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_103_angel_1/avg_103_angel_1%239%241.png": [
+          "media/2d61d9e6947958891f9e79b9e6672ba1ae9f2bc9d5951b15b2b4d6ec0af27a96.png",
+          "86662a7996ebcc7f0c2fa8369d0a31803f24b9bc17c7dc6cc179361ea88fceea"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_692_1/avg_npc_692_1%233%241.png": [
+          "media/4c697806951131677ba47322c42a87de34dd10f9f97239baed631f972dc016f9.png",
+          "fccb7642c599b20171fec44366c9bef6e3e586a6b9f58570bdd63b8199315eca"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_690_1/avg_npc_690_1%232%241.png": [
+          "media/639f956e8583604a7ce2d39924c22dcdf489054bdaaacba8e4c8bbef3a86d90a.png",
+          "05c3ed69ab6e7b3b6503ed26a2823bf2939d3241e84e4f5862349a5307c06cc4"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_690_1/avg_npc_690_1%236%241.png": [
+          "media/8091c1939823d4ff04f9b6557e7579f1481b4aa30c546b3e1fc4c189e7223885.png",
+          "021911119ef246055b33f271c5ccee9f1687a057135dcf94a2bcf19e620f7d0c"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_4014_lunacu_1/avg_4014_lunacu_1%238%242.png": [
+          "media/b8286796c42c40a5f7f60927866e6ca19c5f359b189ddc50543c11ac569da191.png",
+          "22368722b84cff850c36b6602cb0609412fe5ca0767a2c358e85d6407eaa4bda"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_4014_lunacu_1/avg_4014_lunacu_1%239%242.png": [
+          "media/1033867b12d6a703044eba5d82acc37464ed1c9764debb6fe76727529de0891a.png",
+          "7188cf786a13eab9ad4e54cd018cd19aea93d2f1e6ce66b1a0016dd1cae8b19d"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_4014_lunacu_1/avg_4014_lunacu_1%231%242.png": [
+          "media/1c505ce0778aa729fa26ce829c3963b8da84b86cd128917330f2832a3784f8d0.png",
+          "d4830b07cf610ea99865615eca7399b7c6d3e4452f9289f08050e39f9dcb8389"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_4014_lunacu_1/avg_4014_lunacu_1%232%242.png": [
+          "media/b7af4fa2f2b0eb7e739a1b8b3fbe8b6018f907da165848b1b1acf1376c52305c.png",
+          "a34d73a737fcd2f958e675d9fa3b24517ecb8d2a4bb312f27b63a11b70c5cdcf"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_686_1/avg_npc_686_1%2310%241.png": [
+          "media/f1f26cd5cc6403b0003eb8c1b7338176a3c3b4fad6f10b0051ab55e35dc9d2fb.png",
+          "fd9b2e3931665c993ced7baf30a090c3d54b314ad63c7b6bcd5c04520efeedb8"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_686_1/avg_npc_686_1%239%241.png": [
+          "media/9a908f15ad90711f98e3f97021651d448b94d22683dd1e3cfb3ae1dba602dcfb.png",
+          "c366c50d032ab2c09e0c3cff5dc38c7da271717cf816c50cd7c18949fc282ca8"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/bg_prison_corridor.png": [
+          "media/e462b4577bb937c1b0e7dff8f574a84ee37f82718974f2a0d176f7193d02f2eb.png",
+          "3f12ef80e8f5754a3b6581145e88005a73fb69b609aabd66f46a9be0c0f092eb"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_699_1%241.png": [
+          "media/1a2584af663ea36aa82c07d2c6f2ce6b2ab1a28578062f26e56fbdfe02bdfdf0.png",
+          "9d0efb98e344f5cfbb68038d24744cd350b4c61736aed08146026bb58ab5e096"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/33_g9_conferencehall.png": [
+          "media/ae9d6f8e262948fca4ac18c335e89351e3b72bca27d5b3d1caa281f16f4e90c4.png",
+          "5c6a5b4853367d682877c965067113dd27c02429d4e1d051b68abffe4250de0e"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/27_g26_dusk_wild.png": [
+          "media/257ee1d1ae8a092fad478500052bc1ed98543b4d8925d0d7e5d6a81797436a70.png",
+          "71d48fcd9dfc8b2eeb09652b3a0dd62d358e764dbb18fd79c655afe87dfac4cb"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_693_1/avg_npc_693_1%233%241.png": [
+          "media/7b0af36461dd1c4fb7a1f0b404fa7457dd7d3a88b55454332280a5ce289159ba.png",
+          "ab712fc82a2e29497c25c99f54528e54147e6ea9005d41e33da602545fdbb013"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/bg_cellrooma.png": [
+          "media/5be104a4f20215b72e83a84519db4543c7f84106e8b27f0a4b200dcca7a410f5.png",
+          "cc6a4f2f414a505d3cecef78e085848296a881b04030463fb6b19274e5b44bc6"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_686_1/avg_npc_686_1%234%241.png": [
+          "media/11bb9afe29b0d8f4275be9b855395382065b461b0086ce57c9cacbeff1c7de82.png",
+          "13766728d8222a1bf9bcf5b283e933858106a988680355dd7e77bf7d9bf9af5b"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_683_1/avg_npc_683_1%236%241.png": [
+          "media/217c2f5dfc880440a9c5c9cf839a5c44d027d92ae45c8a8a10620ae2e0587519.png",
+          "7d28e716a21a06bf31782c94713b0f4e12d0e476ae8315cb2ba0794dbfe51b8d"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_687_1/avg_npc_687_1%2312%241.png": [
+          "media/bd0f0cece8bdb3ef531f5c4001ad51f26feccb7a51d0b9394fb8a0ba7d11bd7c.png",
+          "652d34a531485f951a2152b72712ec3f6025396675543644aae5b956bd0e5cf3"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_694_1/avg_npc_694_1%232%241.png": [
+          "media/616e8608d1bef4fd673a790e5de9dbd35955fa81b42d5c8b026188e4b65b54ae.png",
+          "ab18ba4194956dd0fa203cfee4a75f4b7f77829420a2f874aca579ae61db7fc6"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_693_1/avg_npc_693_1%235%241.png": [
+          "media/fbd91e7126e5a003dd2842e4556233a987fc4114c833a8e0bf64d3bf8bb1ee19.png",
+          "f0a53956a887a41b9241f1bffeae0ede0b3bf4e663a38331331f642346d68492"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_693_1/avg_npc_693_1%232%241.png": [
+          "media/f0f5f0e41e9f830251cacb4b7619eb9c3581a2d04d103ddad3ba2b852759df4b.png",
+          "5e04d4ebfd20475bf6f80dc1476ddfa228b79546a19299f2d8d75d2178567b64"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_694_1/avg_npc_694_1%236%241.png": [
+          "media/c0708f5a36c75b133ac18bee285f8cb7c4038a11d79e59330763fdbebb020dc9.png",
+          "fccc16c8016e38a1775dcf6156bbd0a1a29cd8286c1e11c868e1a52941e7ec5a"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/33_g8_srcroom.png": [
+          "media/3b3ce581ad139ee0ba75425cb9d6d9539a23ef59d59f5c3f9e8c52eea73fa8fc.png",
+          "179470e901d1ee18c09fd563d72c03d818f0f4ea7ad701ded93e74c29a4d6c3f"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_695_1/avg_npc_695_1%234%241.png": [
+          "media/0cc02ba41c05ced55d99b313a6d19211e763de960324c6e22ac6f6082a6b03a8.png",
+          "fa95f4bef334411fe87141dcf7a4e397a302e8fd5733acea348c32c11d6721da"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_687_1/avg_npc_687_1%233%241.png": [
+          "media/80a4735e0cf92b2029a6de8dca1bd34f95578549d348633b8f7a66a445668877.png",
+          "b576015c4194f43b27668f93a768f8b2f3aad0ec97820b027a2e771b1b297582"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_686_1/avg_npc_686_1%236%241.png": [
+          "media/f4157af9299e3cad77165021031652fdc7238791049e6482412f5d18736f40f1.png",
+          "b97fe1bf96c1f7706fec0da6906e036a34bc31e360954b3b6768646840bb4aac"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_201_moeshd_1/avg_201_moeshd_1%2314%241.png": [
+          "media/5253312f3636cc252103076f64c77e0d94c1a73858ef6aca91583c8ae180d8a2.png",
+          "e01c82cb5510b28777c25c693d974d1e4c04d9551334b0dee6288738396db0c5"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_201_moeshd_1/avg_201_moeshd_1%232%241.png": [
+          "media/37ad89919f2126f6c2bf70d1d2aa058d6a04afee401330cc4afd4ab8f6c5c494.png",
+          "a8b70a1b6526e7a8407c950a2f02fa80cc1b769c3645444b29ac89b53362f7a7"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/bg_ltroom.png": [
+          "media/8b362d2c7bec3df132dab5a05cf7aede34eee0612e896e7aeada42c1f35c5391.png",
+          "fc7bc292a096d5ea993c426b90df57db4a7c60d57ceb4fca29c7c488ac590668"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_684_1/avg_npc_684_1%2310%241.png": [
+          "media/efc22c928b099c7350646e9d04cad4f7610e4de6c728dfc599c9367570529805.png",
+          "d28d250a221f32e0a4094f0a78422eebbd0b0924bed320683eb6e6f64fddb420"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_684_1/avg_npc_684_1%232%241.png": [
+          "media/3ffaa11bafc3bbded017ae7f906cefca3de1b2d9e7a43061d57dadc69bf00ee3.png",
+          "423499cdff70b42360407dd1aa5d4e61c31b35aba2750e472d940a95f22e4330"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_692_1/avg_npc_692_1%231%241.png": [
+          "media/823af25bf3bcc8a3ebf80beeb3d12c4ee779a198c9d0a2a2bcdab469e0eb8017.png",
+          "94034d25da2d5ead0d124ce5bb051063217e68d34ce152f07edb438886a17da9"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_692_1/avg_npc_692_1%232%241.png": [
+          "media/b544dc30c181629180207e67508fa5b7f10597924047136ad1d0dadc7a7d396d.png",
+          "fdc0845db71fe8c831d1af97171733e72e820ee647aef0e2134a71473d5065da"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_690_1/avg_npc_690_1%234%241.png": [
+          "media/7492b7f410f89fabc4f7f1099f38967d6dfe4e3dc962ffe2b8a4eb062cff4ae9.png",
+          "6c7866d3d1912d6a956a0aafefc5d05b52ec83c4b769701fc8e4bbffc97dece0"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_1028_texas2_1/avg_1028_texas2_1%2310%241.png": [
+          "media/b066114b77c500ed10ee6b62543ebd68cc091ead2ca459fb6c3efe45d54f1d69.png",
+          "c48e2750fadc4a94a46692983acaaebf28e1f58b7049459cbf3f5a000bcb167d"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_687_1/avg_npc_687_1%236%241.png": [
+          "media/986281dba9f4e5d0309354009b0178852997619b03c7de87fc53d0702ab72815.png",
+          "cc2bd0d76c1d561f3b78c6390b8affb84e96c238287a60caadd049ce2221eba5"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_683_1/avg_npc_683_1%232%241.png": [
+          "media/8975391e0bdced1b6407b9d25f7ef410a6706338e6ec2c073da5fcab5df36261.png",
+          "abd128b671993789568d3197362bb84be33a660dfa5c47c6fa6be9995c6a442f"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_684_1/avg_npc_684_1%234%241.png": [
+          "media/4f4fe9220b8643c6b3fc4ade0e924d472d8c21d866ce2f35c1e96dae7e8c3fc9.png",
+          "2583aad1c2fd5f2a354a26cc7c9458314c5b50cdc06f976ac42a3b2e23ddc973"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_4065_judge_1/avg_4065_judge_1%237%242.png": [
+          "media/40f28a81b535d98d42aa82f8dc0200f17c5a8eb04266d22e3ed8a7d519290c80.png",
+          "176171189c898480fc9f4661fd95106d2dfa13f9363a2b7081e3730767af004e"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/bg_indoor_u.png": [
+          "media/ee65a3c237b4b68e34752e9cd7603e06056d7f392cbc55b4cab415c8daf47bde.png",
+          "f04b46fcd62e1002c7744cd8cd4812182dfdff35b16782cf4cc893417b49e3ed"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_201_moeshd_1/avg_201_moeshd_1%233%241.png": [
+          "media/2084f7f540d126e1d6a9a1fcc6de188b5dcdbe21931603df73298dc3e3f6c003.png",
+          "cf3c02c364e9df045898ca79cea4ed4b1da495ccaa0af0de46661654515c002f"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_1028_texas2_1/avg_1028_texas2_1%239%241.png": [
+          "media/3a8293bc2348d79ee5a5b85c7cc3e4f4908e5ebb4632a1649066ad9060be74a0.png",
+          "24b31a69e68661b4e6002135d05130426a7efffe511320d1bb63dfc351ce1655"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/bg_hotel.png": [
+          "media/e21fdb1f3da9ca31dd5eb20042ab2f72127b94c03e2266840ad3549f086d12f6.png",
+          "55f55fb03d4d7eb153b58d16193de8f864dce42e9232853857ebea1f50ce577f"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_700_1%241.png": [
+          "media/253b907caae00450ea191596a674860576b2d0bc5a7d193a729e6e09cd8ba8eb.png",
+          "28894e139e0bdda00fa4e7da98f54c255d92698b57037fb5640db86447fc1892"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/bg_lungmencommand.png": [
+          "media/1373797abb89c724b7795a62f9ba688e9af2782b326f33d415f77e1a4eca6886.png",
+          "4dd393bc0dbb9bf42a80cb8648d3c2c94d6339fb4838645aa03808092daba8bc"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_701_1%241.png": [
+          "media/34d6a8f8ca35ea034ce061eaa01feb6cc69ee02293eed83883d2d44646ebaa4b.png",
+          "676a57d809d9862fde4991d78d417fbce89a62ef212c740f3446d87d7c4f4a20"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_686_1/avg_npc_686_1%232%241.png": [
+          "media/3b5aa1d400cd746f272c3726c820c9d0def0f5183326c651f0d28ba45822e6c5.png",
+          "fcb6e3c8a425bee23404310f6b885c9f4a3e4a81e098250739b22ae1fddd6042"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_685_1/avg_npc_685_1%237%241.png": [
+          "media/53b2c8258050c05a41a4a4a97958dcf147b6d332abe0767778b2974fd43a80b4.png",
+          "181c7ba0bd281946587514aa44e1c8708113acde79e14975aedace110a530286"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_4014_lunacu_1/avg_4014_lunacu_1%235%242.png": [
+          "media/c4e0a91d895f9b5b6165c6ed27fd94b9f636e4738007ad3915a32e53e07a1eae.png",
+          "ea4859d023449b6b5ff5ff9516772bb75060a04672317a0a7b39c2257e4726b4"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_702_1%241.png": [
+          "media/6ead37f2f655ccfe12f72155fcf720c2587872011ce72b2a61d647a8e3504177.png",
+          "3fa8f6c2b7301d9f5771f86850e7e45a230645b90243aa42584a71eb4866c23f"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/backgrounds/26_g6_laterano_chapelin.png": [
+          "media/9c3bb5154c52acc238981c3d1c40b87d2840bf5d24730beb94869e4dfe698365.png",
+          "a56cb6d12a9d83a474cdd9b17f544efb78b8263e62c816770c97676b6621489e"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_691_1/avg_npc_691_1%235%241.png": [
+          "media/84796cba00ec772158788f92d636c28b2755eb7ca71599ae973fd23e07d0966e.png",
+          "c07af2ece333b20ea3e0191738486747b14ed8b8977671e4d832e676891c7fe8"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_691_1/avg_npc_691_1%231%241.png": [
+          "media/57e48e5c3812c3fa4f3c1f0d58da9c4a2b76ff54818e2ce34c245231852e24cc.png",
+          "fe69dfa1ed21cde7f17fc1d83924f40af96b65dc931930d87a6703ece9d09db0"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_4014_lunacu_1/avg_4014_lunacu_1%237%242.png": [
+          "media/3650500ec79e2b39be1569b5cea29fcd8b39b30fd1282002bea23d91a9f18251.png",
+          "22f52379f73fd991790226544c54841acd8a11be09f02740f30c393d5144cf98"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_npc_691_1/avg_npc_691_1%236%241.png": [
+          "media/53f2bb2aa5ec51653eb06a4ff279cebb0586613182abf1490041981dc0f8d3ab.png",
+          "441796ffb446d2b3824598113be001b2649bb92df2ca5cd7cc097e0b11696794"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/char_1502_crowns/char_1502_crowns.png": [
+          "media/552007189c562b3d69df9d6b6a569c4614967691e1643ff4da93e4afd2709aac.png",
+          "151ecc81b9b124aceffe2baa41cfb48e540ac2606a69ffe0bb083add58ccbc0d"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/char_144_red_7/char_144_red_7.png": [
+          "media/3e3760f868e8d216547ba2470ec2ee32d9395b64f0ab7e6d2657db4141b44851.png",
+          "12474a2de0ad78ef18509bd1173e7a20b53cfe0663e81249f4342a69d0f7f6d2"
+        ],
+        "https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/avg/characters/avg_427_vigil_1/avg_427_vigil_1%233%241.png": [
+          "media/ff78463006746a621692b909d91b6f24006a734d19a8b28e85aa93906bf948e9.png",
+          "5e65c3cfd46bdf7bf9c4bd5219dfda0fd5163d9ec6e523f76d73521c13829c05"
+        ]
+      },
+      "stories": {
+        "activities/act21side/level_act21side_st01": [
+          "story/act21side/level_act21side_st01.txt",
+          "awqovMs4Gx4BvgoQ1rGsPaodC3/l+xS5PaKSEbCaiB0="
+        ],
+        "activities/act21side/level_act21side_01_beg": [
+          "story/act21side/level_act21side_01_beg.txt",
+          "gWRpPWWNsk5ruQ5N5UhS3wcpkC4eec4qgPcTHckkDDo="
+        ],
+        "activities/act21side/level_act21side_01_end": [
+          "story/act21side/level_act21side_01_end.txt",
+          "+/7MlWgdYFp3yWJioWmi1/XHPTt/X7IYyQV7oWzv1ac="
+        ],
+        "activities/act21side/level_act21side_02_beg": [
+          "story/act21side/level_act21side_02_beg.txt",
+          "JfrhbTjRINYv1D6w7iw2h/ZyO6QW1RryYFedF3VP8KQ="
+        ],
+        "activities/act21side/level_act21side_02_end": [
+          "story/act21side/level_act21side_02_end.txt",
+          "6COJN1JOxoFoSZLUCdePN2Zrj/4uUiaTzogna/Rx88A="
+        ],
+        "activities/act21side/level_act21side_03_beg": [
+          "story/act21side/level_act21side_03_beg.txt",
+          "vZRsys2GgWMYHUHljBSEZDQNbcHRtf2h70Wh18j5VCs="
+        ],
+        "activities/act21side/level_act21side_03_end": [
+          "story/act21side/level_act21side_03_end.txt",
+          "U13zH+jDpcLkTwPIMWGHqiUKufNXEdkZlqvSNTFcAr8="
+        ],
+        "activities/act21side/level_act21side_04_beg": [
+          "story/act21side/level_act21side_04_beg.txt",
+          "+YOCLQ4ls2cMMUjkzGLpvMHupVNEcl+0mrROFbNOw34="
+        ],
+        "activities/act21side/level_act21side_04_end": [
+          "story/act21side/level_act21side_04_end.txt",
+          "mZVGampaoXV8pPRzmOKttKTDh6U9ThhQJHwTrqommUk="
+        ],
+        "activities/act21side/level_act21side_st02": [
+          "story/act21side/level_act21side_st02.txt",
+          "w+PMRP90KrIu68LVT/swvfr/bclcPpeXmEMYOCFY4dk="
+        ],
+        "activities/act21side/level_act21side_05_beg": [
+          "story/act21side/level_act21side_05_beg.txt",
+          "0INwXuTUeERsc3tUPvWfKzSUQE4t1/1OcfGBbMlsURM="
+        ],
+        "activities/act21side/level_act21side_05_end": [
+          "story/act21side/level_act21side_05_end.txt",
+          "FDqym3zG6CurahledRButvQOQqeIkTtAYpqgc8w/Jvs="
+        ],
+        "activities/act21side/level_act21side_06_beg": [
+          "story/act21side/level_act21side_06_beg.txt",
+          "EY3lmaSLseN4yOa1OiSAYgMg19pmYFImZG76y6cMgtU="
+        ],
+        "activities/act21side/level_act21side_06_end": [
+          "story/act21side/level_act21side_06_end.txt",
+          "7XD3GTxEgoYqqva+BVOKTK2sW5YZwRfBVEMHbMKX/LY="
+        ],
+        "activities/act21side/level_act21side_07_beg": [
+          "story/act21side/level_act21side_07_beg.txt",
+          "cf87JytyM97HLE/MnHLuCFvUZabde1FOWqt3m9ORntw="
+        ],
+        "activities/act21side/level_act21side_07_end": [
+          "story/act21side/level_act21side_07_end.txt",
+          "fLHTnsflQXwF2BuIDp51MMBFo0ScD8fGpcydiE+dgAs="
+        ],
+        "activities/act21side/level_act21side_08_beg": [
+          "story/act21side/level_act21side_08_beg.txt",
+          "d4l1Lk3UJuuu0276wcImUfxbZTN0IlTMlpMjfMgDHUc="
+        ],
+        "activities/act21side/level_act21side_08_end": [
+          "story/act21side/level_act21side_08_end.txt",
+          "qTIVgBCXdUh5MIvTKju2E/MkdkbWt/l27H59ISE3ooQ="
+        ],
+        "activities/act21side/level_act21side_st03": [
+          "story/act21side/level_act21side_st03.txt",
+          "Hb1/9ZJiQWQegvSlbFyyfggcike3MV3xNmSu+5ItY70="
+        ],
+        "activities/act21side/level_act21side_09_beg": [
+          "story/act21side/level_act21side_09_beg.txt",
+          "pS34sAzqD2s0x8KQ/nm7gsJpKqSGe/4mIdIcRId1FFQ="
+        ],
+        "activities/act21side/level_act21side_09_end": [
+          "story/act21side/level_act21side_09_end.txt",
+          "onNSSx8lea9NsCk6ArrF4pkD4WwSqgDIM3ihBaae9V8="
+        ],
+        "activities/act21side/level_act21side_10_beg": [
+          "story/act21side/level_act21side_10_beg.txt",
+          "C6DZ0sgjwla0zM4RbN2MO0EYDviVYmlzm0ft2Ru+bEY="
+        ],
+        "activities/act21side/level_act21side_10_end": [
+          "story/act21side/level_act21side_10_end.txt",
+          "kdFjaTHu0gajsezaoZrG0y3UwNiSRA+GXcYSpQJ9TdI="
+        ],
+        "activities/act21side/level_act21side_st04": [
+          "story/act21side/level_act21side_st04.txt",
+          "6cUY2vh9uJixkGmbrVVKbURDQCToMVjjQDp8H0/05vU="
+        ]
+      }
+    }
+  },
+  "bgm": "external",
+  "video": "external"
+}
